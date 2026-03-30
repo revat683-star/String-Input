@@ -1,0 +1,14 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string name;
+    cin >> name;           // Single word
+    // or
+    getline(cin, name);    // Full line with spaces
+
+    cout << name;
+
+    return 0;
+}
